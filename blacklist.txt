@@ -1,0 +1,3 @@
+badphishingsite.com
+malicious-example.net
+evil-login.ru

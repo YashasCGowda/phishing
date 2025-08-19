@@ -1,0 +1,4 @@
+Flask
+validators
+requests
+python-whois
